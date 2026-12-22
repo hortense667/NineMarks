@@ -6,7 +6,9 @@
 <h1>お気に入り</h1>
 <input id="q" hidden type="search" placeholder="全ブックマークを検索" aria-label="全ブックマークを検索">
 <button id="search" title="検索（Ctrl+F）"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
-<button id="edit" title="お気に入りを編集"><svg viewBox="0 0 24 24"><path d="M4 16 17 3l4 4L8 20l-5 1zM14 6l4 4"/></svg></button>
+<button id="edit" title="ブックマークを編集"><svg viewBox="0 0 24 24"><path d="M4 16 17 3l4 4L8 20l-5 1zM14 6l4 4"/></svg></button>
 </header>
+<nav hidden><button id="fav">お気に入り</button><button id="manage">ブックマークバー</button></nav>
+<dialog><h2 id="action"></h2><p id="item"></p><input id="title" aria-label="名前"><footer><button id="cancel">キャンセル</button><button id="remove">削除</button><button id="apply">保存</button></footer></dialog>
 <main></main><div id="notice" role="status" hidden></div>
 <script src="popup.js"></script></body></html>
