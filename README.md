@@ -10,7 +10,7 @@
 
 ## インストール
 
-1. このリポジトリを [ZIP でダウンロード](../../archive/refs/heads/main.zip) して展開し、使い続けられる場所に置きます。
+1. [最新の Release](https://github.com/hortense667/NineMarks/releases/latest) から `NineMarks_x_x_x.zip` をダウンロードし、「すべて展開」して、NineMarks フォルダを使い続けられる場所に置きます。
 2. Chrome で `chrome://extensions/` を開き、右上の「デベロッパー モード」をオンにします。
 3. 「パッケージ化されていない拡張機能を読み込む」で、`manifest.json` が入ったフォルダを選びます。
 4. パズルのピースのメニューから「九点ブックマーク」をピン留めします。
