@@ -1,0 +1,23 @@
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{margin:0;width:360px;height:552px;padding:8px;background:#e9eef6;color:#263447;font:14px "Yu Gothic UI","Meiryo",sans-serif;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:5px;background:#f8faff;padding:10px 12px 6px;border-radius:23px 23px 0 0}
+h1,input{margin:0;min-width:0;flex:1;font-size:18px;font-weight:600;padding-left:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+input{border:1px solid #9bb5dc;border-radius:22px;padding:8px 12px;font:inherit}
+button{font:inherit;color:inherit;background:transparent;border:none;border-radius:22px;cursor:pointer;padding:0}
+header button{height:36px;width:36px;display:grid;place-items:center}
+button:hover,.over{background:#dfeaff}button:focus-visible,input:focus-visible{outline:2px solid #1467c8;outline-offset:-2px}
+#edit{background:#d4e4ff;width:54px;color:#174574}#edit:hover{background:#c1d9ff}
+svg{width:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+main{overflow:auto;scrollbar-width:thin;scrollbar-color:#bcc8d9 transparent;border-radius:0 0 22px 22px}
+section{padding:6px 7px 12px}section:first-child{background:#f8faff;border-radius:0 0 24px 24px}
+h2{font-size:14px;margin:11px 10px;color:#485a72}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.tile{height:94px;position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:11px 4px 0;border-radius:18px}
+.label{font-size:13px;line-height:17px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.icon{width:36px;height:36px;flex:none;display:grid;place-items:center;position:relative;font:bold 20px sans-serif;border-radius:12px}
+img{position:absolute;width:100%;height:100%;object-fit:contain}
+.folder{background:linear-gradient(#85baff,#5093ee);clip-path:polygon(0 9%,38% 9%,49% 21%,100% 21%,100% 91%,0 91%);border-radius:8px;color:white;font-size:12px;padding-top:7px}
+mark{position:absolute;right:5px;top:3px;border-radius:50%;width:22px;line-height:22px;background:#d5e5ff;color:#155ab0;font-weight:bold}
+.selected{background:#1765c1;color:white}
+p{font-size:13px;line-height:1.6;text-align:center;color:#536885;margin:6px}
+#notice{position:fixed;bottom:12px;left:12px;right:12px;text-align:center;background:#263447;color:white;padding:10px;border-radius:16px;pointer-events:none}

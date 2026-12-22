@@ -1,0 +1,8 @@
+{
+ "manifest_version":3,"name":"九点ブックマーク","version":"0.1.0",
+ "description":"9つの点から、Chromeのブックマークを3列のアイコンで開きます。",
+ "permissions":["bookmarks","favicon","storage"],
+ "icons":{"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+ "action":{"default_popup":"popup.html","default_title":"九点ブックマーク"},
+ "content_security_policy":{"extension_pages":"script-src 'self'; object-src 'none'; img-src 'self'; connect-src 'none'"}
+}
